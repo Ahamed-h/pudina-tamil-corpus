@@ -1,0 +1,1727 @@
+{
+  "summary": {
+    "modes": {
+      "modern": {
+        "sentences_original": 15500,
+        "sentences_kept": 15467,
+        "sentences_removed": 33,
+        "words_original": 10488,
+        "words_reviewed": 45423,
+        "mode_bytes": 38598086,
+        "validation": {
+          "sentence_ids_unique": true,
+          "word_ids_unique": true,
+          "word_records_unique_nfc": true,
+          "all_source_refs_exist": true,
+          "bad_source_ref_count": 0,
+          "frequencies_match_sentences": true,
+          "frequency_mismatch_count": 0,
+          "transliteration_complete": true,
+          "all_sentences_valid": true,
+          "no_adult_content": true,
+          "encoding_and_nfc": true,
+          "encoding_problems": []
+        },
+        "coverage": {
+          "covered": {
+            "வ": "வந்து",
+            "ந்": "வந்து",
+            "து": "வந்து",
+            "ஒ": "ஒரு",
+            "ரு": "ஒரு",
+            "அ": "அந்த",
+            "த": "அந்த",
+            "தா": "தான்",
+            "ன்": "தான்",
+            "நா": "நான்",
+            "ந": "நம்ம",
+            "ம்": "நம்ம",
+            "ம": "நம்ம",
+            "மா": "மாதிரி",
+            "தி": "மாதிரி",
+            "ரி": "மாதிரி",
+            "ரொ": "ரொம்ப",
+            "ப": "ரொம்ப",
+            "இ": "இந்த",
+            "ப்": "இப்போ",
+            "போ": "இப்போ",
+            "க்": "இருக்கும்",
+            "கு": "இருக்கும்",
+            "எ": "எனக்கு",
+            "ன": "எனக்கு",
+            "ங்": "நாங்கள்",
+            "க": "நாங்கள்",
+            "ள்": "நாங்கள்",
+            "கொ": "கொஞ்சம்",
+            "ஞ்": "கொஞ்சம்",
+            "ச": "கொஞ்சம்",
+            "ல்": "நல்லா",
+            "லா": "நல்லா",
+            "தை": "அதை",
+            "லை": "இல்லை",
+            "சா": "சார்",
+            "ர்": "சார்",
+            "நீ": "நீங்கள்",
+            "ஆ": "ஆ",
+            "நி": "நிறைய",
+            "றை": "நிறைய",
+            "ய": "நிறைய",
+            "னா": "ஆனால்",
+            "பு": "அப்புறம்",
+            "ற": "அப்புறம்",
+            "ண்": "பண்ணி",
+            "ணி": "பண்ணி",
+            "கே": "அங்கே",
+            "ய்": "போய்",
+            "ரெ": "ரெண்டு",
+            "டு": "ரெண்டு",
+            "யா": "நிறையா",
+            "கூ": "கூட",
+            "ட": "கூட",
+            "ல": "நல்ல",
+            "டி": "எப்படி",
+            "ஓ": "ஓகே",
+            "மே": "மேம்",
+            "று": "ஒன்று",
+            "ட்": "போட்டு",
+            "னு": "அப்படின்னு",
+            "ளு": "எங்களுக்கு",
+            "சொ": "சொல்லி",
+            "லி": "சொல்லி",
+            "உ": "உங்களுக்கு",
+            "தே": "அதே",
+            "பே": "பேர்",
+            "பி": "பிடிக்கும்",
+            "வீ": "வீட்டில்",
+            "சி": "சின்ன",
+            "கி": "இருக்கிற",
+            "ச்": "வச்சு",
+            "சு": "வச்சு",
+            "பெ": "பெரிய",
+            "மூ": "மூணு",
+            "ணு": "மூணு",
+            "பா": "பார்த்து",
+            "த்": "பார்த்து",
+            "மி": "தமிழ்",
+            "ழ்": "தமிழ்",
+            "லு": "நாலு",
+            "ஏ": "ஏன்னா",
+            "யூ": "யூஸ்",
+            "தெ": "இதெல்லாம்",
+            "வே": "வேலை",
+            "ண": "பண்ண",
+            "ழு": "ஏழு",
+            "தீ": "பார்த்தீங்கன்னா",
+            "வ்": "ஒவ்வொரு",
+            "வொ": "ஒவ்வொரு",
+            "ள": "உள்ள",
+            "யே": "அப்படியே",
+            "மு": "முடியாது",
+            "ளோ": "எவ்வளோ",
+            "வி": "வந்துவிட்டு",
+            "வு": "அதுவும்",
+            "கா": "இருக்காங்க",
+            "டை": "கிடையாது",
+            "ரை": "வரைக்கும்",
+            "ர": "வர",
+            "நே": "நேரம்",
+            "யு": "முடியும்",
+            "செ": "செஞ்சு",
+            "வா": "வாங்கி",
+            "டா": "கரெக்டாக",
+            "ற்": "பற்றி",
+            "றி": "பற்றி",
+            "ளை": "நாளைக்கு",
+            "லே": "மேலே",
+            "யி": "போயிட்டு",
+            "லோ": "கிலோ",
+            "னோ": "என்னோட",
+            "னெ": "என்னென்ன",
+            "ணா": "அண்ணா",
+            "ழை": "மழை",
+            "சே": "சேர்ந்து",
+            "னி": "தனியாக",
+            "மீ": "மீன்",
+            "றோ": "அப்புறோம்",
+            "ஊ": "ஊரில்",
+            "தோ": "ஏதோ",
+            "வெ": "வெளியே",
+            "ளி": "வெளியே",
+            "டூ": "டூ",
+            "தொ": "தொள்ளாயிரத்தி",
+            "ளா": "தொள்ளாயிரத்தி",
+            "கோ": "கோயில்",
+            "மொ": "மொழி",
+            "ழி": "மொழி",
+            "டோ": "ஃபோட்டோ",
+            "பை": "மொபைல்",
+            "றா": "பண்ணுறாங்க",
+            "டெ": "டெலிவரி",
+            "பொ": "பொங்கல்",
+            "கீ": "கீழே",
+            "ழே": "கீழே",
+            "ஐ": "ஐந்து",
+            "னை": "எத்தனை",
+            "ரே": "ஒரே",
+            "வை": "தேவையான",
+            "ணூ": "தொண்ணூற்றி",
+            "வோ": "பண்ணுவோம்",
+            "ரூ": "ரூபா",
+            "ழ": "அழகாக",
+            "னே": "உடனே",
+            "மை": "சமையல்",
+            "சூ": "சூப்பராக",
+            "ரா": "சூப்பராக",
+            "கை": "இயற்கை",
+            "னொ": "இன்னொரு",
+            "ஈ": "ஈஸியாக",
+            "சை": "ஆசை",
+            "றே": "சொல்கிறேன்",
+            "டீ": "டீ",
+            "ரோ": "ஆரோக்கியமாக",
+            "டே": "கிட்டே",
+            "நெ": "நெல்",
+            "பூ": "பூ",
+            "மெ": "கவர்மெண்ட்",
+            "யை": "வேலையை",
+            "ளே": "உள்ளே",
+            "சீ": "சீக்கிரம்",
+            "நூ": "நூறு",
+            "ரீ": "த்ரீ",
+            "ணே": "பண்ணேன்",
+            "நோ": "நோய்",
+            "மௌ": "அமௌண்ட்",
+            "தூ": "தூரம்",
+            "தௌ": "தௌசண்ட்",
+            "யோ": "யோகா",
+            "ணெ": "எண்ணெய்",
+            "நை": "நைட்டு",
+            "பீ": "ஃபீல்",
+            "ழா": "திருவிழா",
+            "மோ": "மோஸ்ட்லி",
+            "வூ": "தஞ்சாவூர்",
+            "ளீ": "கிளீன்",
+            "ணீ": "தண்ணீர்",
+            "ளூ": "உள்ளூர்",
+            "யெ": "மாதிரியெல்லாம்",
+            "கெ": "கிரிக்கெட்",
+            "ஞ": "இளைஞர்கள்",
+            "நு": "தொழில்நுட்பம்",
+            "சோ": "சோளம்",
+            "ஞா": "ஞாபகம்",
+            "ணோ": "பண்ணோம்",
+            "லீ": "இங்கிலீஷ்",
+            "லூ": "கல்லூரி",
+            "லொ": "லொக்கேஷன்",
+            "லெ": "லெவலில்",
+            "னூ": "நானூறு",
+            "றீ": "பண்ணுறீங்க",
+            "ணை": "மண்ணை",
+            "யீ": "குறியீட்டை",
+            "ரௌ": "க்ரௌண்ட்",
+            "னீ": "பன்னீர்",
+            "நொ": "நொண்டி",
+            "சௌ": "சௌகரியமா",
+            "கௌ": "அக்கௌண்ட்",
+            "டொ": "டொண்ட்டி",
+            "ளெ": "பசங்களெலாம்",
+            "ங": "ங",
+            "பௌ": "பௌர்ணமி",
+            "றொ": "வேறொன்று",
+            "யொ": "இப்படியொரு",
+            "றூ": "சோறூட்டி",
+            "ழோ": "தமிழோடு",
+            "ளௌ": "ஐக்ளௌட்",
+            "ழெ": "கூழெல்லாம்",
+            "டௌ": "டௌன்",
+            "றெ": "தொண்ணூற்றெட்டு",
+            "ணொ": "பண்ணொவுன்னே"
+          },
+          "aaytham_examples": [
+            "ஃபோன்",
+            "ஃபோட்டோ",
+            "ஃபஸ்ட்டு",
+            "ஃபுல்லாக",
+            "ஃபைவ்",
+            "ஃபஸ்ட்",
+            "ஃப்ரெண்ட்ஸ்",
+            "ஃபுட்",
+            "ஃபுல்",
+            "ஃபர்ஸ்ட்டு",
+            "ஆஃப்",
+            "ஃபேமிலி"
+          ],
+          "unrecognized": {
+            "ஸோ": 39,
+            "ஸ்": 2655,
+            "ஹ": 55,
+            "ஷ": 545,
+            "ஜா": 147,
+            "ஜ்": 150,
+            "ஷ்": 274,
+            "ஸி": 180,
+            "ஜி": 209,
+            "ஷே": 35,
+            "ஹெ": 54,
+            "லாே": 9,
+            "ஸு": 365,
+            "ஷி": 93,
+            "ஜை": 17,
+            "ஜ": 151,
+            "ஜீ": 41,
+            "ஹி": 39,
+            "ஜூ": 29,
+            "ஹோ": 49,
+            "ஸா": 160,
+            "ஷா": 64,
+            "ஹே": 31,
+            "ஸெ": 50,
+            "ஹா": 117,
+            "ஜெ": 144,
+            "ஹை": 24,
+            "ஸ": 83,
+            "ஜு": 62,
+            "ஸை": 87,
+            "ஷோ": 19,
+            "ஜோ": 15,
+            "ஜே": 14,
+            "ஷு": 23,
+            "ஷீ": 14,
+            "ஷூ": 9,
+            "ஹீ": 10,
+            "ஷை": 10,
+            "ஹூ": 4,
+            "ஸே": 24,
+            "நுா": 1,
+            "ஹ்": 3,
+            "ஷெ": 10,
+            "டாே": 2,
+            "ஸீ": 5,
+            "இ்": 1,
+            "ஷொ": 1,
+            "கொா": 1,
+            "ஜொ": 2,
+            "ஸூ": 1,
+            "ணுா": 1,
+            "துா": 1,
+            "ணு்": 1,
+            "ஹு": 2,
+            "டா்": 1,
+            "லுா": 1,
+            "ஸொ": 1
+          }
+        },
+        "missing": [
+          "ஔ",
+          "ஙா",
+          "ஙி",
+          "ஙீ",
+          "ஙு",
+          "ஙூ",
+          "ஙெ",
+          "ஙே",
+          "ஙை",
+          "ஙொ",
+          "ஙோ",
+          "ஙௌ",
+          "ஞி",
+          "ஞீ",
+          "ஞு",
+          "ஞூ",
+          "ஞெ",
+          "ஞே",
+          "ஞை",
+          "ஞொ",
+          "ஞோ",
+          "ஞௌ",
+          "ணௌ",
+          "நௌ",
+          "யௌ",
+          "லௌ",
+          "வௌ",
+          "ழீ",
+          "ழூ",
+          "ழொ",
+          "ழௌ",
+          "ளொ",
+          "றௌ",
+          "னௌ"
+        ],
+        "missing_details": [
+          {
+            "letter": "ஔ",
+            "category": "உயிரெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙா",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙி",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙீ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙு",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙூ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙெ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙே",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙை",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙொ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙோ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞி",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞீ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞு",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞூ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞெ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞே",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞை",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞொ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞோ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ணௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "நௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "யௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "லௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "வௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ழீ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ழூ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ழொ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ழௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ளொ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "றௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "னௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          }
+        ]
+      },
+      "traditional": {
+        "sentences_original": 18000,
+        "sentences_kept": 17924,
+        "sentences_removed": 76,
+        "words_original": 10403,
+        "words_reviewed": 60488,
+        "mode_bytes": 46256428,
+        "validation": {
+          "sentence_ids_unique": true,
+          "word_ids_unique": true,
+          "word_records_unique_nfc": true,
+          "all_source_refs_exist": true,
+          "bad_source_ref_count": 0,
+          "frequencies_match_sentences": true,
+          "frequency_mismatch_count": 0,
+          "transliteration_complete": true,
+          "all_sentences_valid": true,
+          "no_adult_content": true,
+          "encoding_and_nfc": true,
+          "encoding_problems": []
+        },
+        "coverage": {
+          "covered": {
+            "ஒ": "ஒரு",
+            "ரு": "ஒரு",
+            "ம": "மற்றும்",
+            "ற்": "மற்றும்",
+            "று": "மற்றும்",
+            "ம்": "மற்றும்",
+            "இ": "இந்த",
+            "ந்": "இந்த",
+            "த": "இந்த",
+            "எ": "என்று",
+            "ன்": "என்று",
+            "வே": "வேண்டும்",
+            "ண்": "வேண்டும்",
+            "டு": "வேண்டும்",
+            "ன": "என",
+            "ற": "என்ற",
+            "து": "இது",
+            "அ": "அவர்",
+            "வ": "அவர்",
+            "ர்": "அவர்",
+            "உ": "உள்ள",
+            "ள்": "உள்ள",
+            "ள": "உள்ள",
+            "ஆ": "ஆனால்",
+            "னா": "ஆனால்",
+            "ல்": "ஆனால்",
+            "தா": "தான்",
+            "ப": "பல",
+            "ல": "பல",
+            "மு": "முதல்",
+            "க்": "மக்கள்",
+            "க": "மக்கள்",
+            "கு": "இருக்கும்",
+            "நா": "நான்",
+            "ர": "அரசு",
+            "சு": "அரசு",
+            "லை": "இல்லை",
+            "மே": "மேலும்",
+            "லு": "மேலும்",
+            "சி": "சில",
+            "கொ": "கொண்டு",
+            "நி": "நிலையில்",
+            "யி": "நிலையில்",
+            "பி": "பி",
+            "செ": "செய்து",
+            "ய்": "செய்து",
+            "ட": "கடந்த",
+            "நீ": "நீங்கள்",
+            "ங்": "நீங்கள்",
+            "மூ": "மூலம்",
+            "ரை": "வரை",
+            "தி": "இந்திய",
+            "ய": "இந்திய",
+            "போ": "போன்ற",
+            "மி": "தமிழ்",
+            "ழ்": "தமிழ்",
+            "றி": "குறித்து",
+            "த்": "குறித்து",
+            "ரோ": "கொரோனா",
+            "சே": "சேர்ந்த",
+            "பு": "புதிய",
+            "நே": "நேற்று",
+            "தொ": "தொடர்ந்து",
+            "பே": "பேர்",
+            "மீ": "மீது",
+            "கி": "வருகிறது",
+            "னை": "சென்னை",
+            "வு": "மிகவும்",
+            "ட்": "மட்டும்",
+            "பெ": "பெரிய",
+            "ரி": "பெரிய",
+            "தை": "அதை",
+            "ழ": "தமிழக",
+            "டி": "டி",
+            "மை": "அமைச்சர்",
+            "ச்": "அமைச்சர்",
+            "ச": "அமைச்சர்",
+            "யு": "முடியும்",
+            "தே": "தேர்தல்",
+            "மா": "மாதம்",
+            "ந": "நல்ல",
+            "ஏ": "ஏ",
+            "கூ": "கூட",
+            "வை": "வைத்து",
+            "ஐ": "ஐ",
+            "ளி": "உள்ளிட்ட",
+            "ரே": "ஒரே",
+            "கை": "கைது",
+            "றா": "என்றால்",
+            "ரூ": "ரூபாய்",
+            "பா": "ரூபாய்",
+            "ப்": "இப்போது",
+            "வ்": "ஒவ்வொரு",
+            "வொ": "ஒவ்வொரு",
+            "கா": "காரணமாக",
+            "ண": "காரணமாக",
+            "ணி": "மணி",
+            "னு": "இன்னும்",
+            "றை": "முறை",
+            "வி": "கல்வி",
+            "வெ": "வெற்றி",
+            "தெ": "தெரிவித்துள்ளார்",
+            "ளா": "தெரிவித்துள்ளார்",
+            "டை": "கிடைக்கும்",
+            "யா": "முடியாது",
+            "யோ": "ஆகியோர்",
+            "ழு": "முழுவதும்",
+            "லா": "எல்லாம்",
+            "வீ": "வீட்டில்",
+            "ணீ": "தண்ணீர்",
+            "லீ": "போலீசார்",
+            "சா": "போலீசார்",
+            "கே": "கே",
+            "சை": "சிகிச்சை",
+            "வா": "இவ்வாறு",
+            "ஓ": "ஓர்",
+            "லி": "தேர்தலில்",
+            "கோ": "கோடி",
+            "கீ": "கீழ்",
+            "ணை": "விசாரணை",
+            "பொ": "பொது",
+            "யே": "வெளியே",
+            "மொ": "மொத்த",
+            "ஞ்": "கொஞ்சம்",
+            "சொ": "சொல்லி",
+            "ழி": "தொழில்",
+            "டா": "கூடாது",
+            "மெ": "அமெரிக்க",
+            "ளு": "உங்களுக்கு",
+            "நோ": "நோய்",
+            "ரா": "எதிராக",
+            "ஊ": "ஊராட்சி",
+            "னி": "மனித",
+            "லோ": "கிலோ",
+            "னே": "உடனே",
+            "மோ": "மோடி",
+            "ளை": "நாளை",
+            "ழை": "மழை",
+            "பூ": "தடுப்பூசி",
+            "டெ": "டெல்லி",
+            "லூ": "கல்லூரி",
+            "னொ": "இன்னொரு",
+            "டே": "கொண்டே",
+            "ழா": "விழா",
+            "பை": "சபை",
+            "சீ": "சீன",
+            "லே": "மேலே",
+            "ரொ": "ரொம்ப",
+            "தோ": "ஏதோ",
+            "ணெ": "எண்ணெய்",
+            "தீ": "தீவிர",
+            "டீ": "திடீரென",
+            "ரெ": "திடீரென",
+            "ளே": "உள்ளே",
+            "னெ": "ஏனெனில்",
+            "நெ": "நெல்",
+            "யை": "பகுதியை",
+            "ஈ": "ஈரோடு",
+            "கெ": "கிரிக்கெட்",
+            "றொ": "மற்றொரு",
+            "டோ": "அக்டோபர்",
+            "ஞ": "இளைஞர்கள்",
+            "ழே": "கீழே",
+            "ணு": "அணு",
+            "ளூ": "உள்ளூர்",
+            "ணா": "கருணாநிதி",
+            "சூ": "சூழல்",
+            "சோ": "சோதனை",
+            "ரீ": "ஸ்ரீ",
+            "றே": "என்றே",
+            "நூ": "நூல்",
+            "னோ": "பேசினோம்",
+            "றோ": "இருக்கிறோம்",
+            "நு": "தொழில்நுட்ப",
+            "யூ": "நியூசிலாந்து",
+            "வூ": "தஞ்சாவூர்",
+            "ழீ": "தமிழீழ",
+            "தூ": "தூள்",
+            "பௌ": "பௌத்த",
+            "யீ": "வெளியீடு",
+            "லெ": "கலெக்டர்",
+            "நொ": "கிளிநொச்சி",
+            "பீ": "காப்பீடு",
+            "ஞா": "ஞாயிறு",
+            "ளோ": "உள்ளோம்",
+            "வோ": "என்னவோ",
+            "றெ": "என்றெல்லாம்",
+            "ணே": "கணேசன்",
+            "டூ": "மேட்டூர்",
+            "கௌ": "கௌரவ",
+            "நை": "நைட்",
+            "னீ": "பன்னீர்",
+            "யொ": "அப்படியொரு",
+            "யெ": "இதையெல்லாம்",
+            "ணோ": "காணோம்",
+            "ளீ": "ப்ளீஸ்",
+            "றீ": "இருக்கிறீர்களா",
+            "மௌ": "மௌனம்",
+            "னூ": "அகநானூறு",
+            "ணொ": "காணொளி",
+            "ளெ": "க்ளெய்ம்",
+            "றூ": "சிற்றூரில்",
+            "லொ": "சொல்லொணா",
+            "டொ": "டொக்",
+            "ளொ": "புளொட்",
+            "ங": "அங்ஙனம்",
+            "சௌ": "அசௌகரியத்துக்கு",
+            "ணூ": "எண்ணூரில்",
+            "ழெ": "ஏழெட்டு",
+            "ஔ": "ஔபாசனம்",
+            "ரௌ": "க்ரௌலி",
+            "ஞை": "சமிக்ஞைகளை",
+            "ழோ": "சீழோ",
+            "ஞு": "ஞு",
+            "ஞொ": "ஞொப்பா",
+            "ஞீ": "திருப்பைஞ்ஞீலி",
+            "தௌ": "தௌஹீத்",
+            "நௌ": "நௌபர்",
+            "வௌ": "வௌ"
+          },
+          "aaytham_examples": [
+            "புதுடில்லிஃ",
+            "எஃப்",
+            "கூறியதாவதுஃ",
+            "ஆஃப்",
+            "சென்னைஃ",
+            "பிறப்புஃ",
+            "ஃபர்ஸ்ட்",
+            "குறிப்புஃ",
+            "பேசியதாவதுஃ",
+            "ஃபேஸ்புக்",
+            "ஃபேஸ்புக்கில்",
+            "நிஃப்டி"
+          ],
+          "unrecognized": {
+            "ஸ்": 1634,
+            "ஜி": 183,
+            "ஜ": 351,
+            "ஜே": 32,
+            "ஷ": 289,
+            "ஜூ": 15,
+            "ஸா": 52,
+            "ஜெ": 136,
+            "ஷ்": 271,
+            "ஜை": 31,
+            "ஜா": 154,
+            "ஸ": 72,
+            "ஹெ": 42,
+            "ஜோ": 34,
+            "ஹி": 65,
+            "லுா": 35,
+            "ஷூ": 9,
+            "ஹோ": 29,
+            "ஜ்": 145,
+            "ஷா": 84,
+            "ஹ்": 44,
+            "ஸி": 133,
+            "ஹா": 125,
+            "ஜீ": 41,
+            "ஷே": 18,
+            "ஷீ": 9,
+            "ஹ": 107,
+            "ஸை": 26,
+            "ஹீ": 31,
+            "ஹே": 22,
+            "ஜு": 22,
+            "ஷோ": 16,
+            "ஸீ": 5,
+            "ஷி": 96,
+            "ஶி": 6,
+            "ஹை": 24,
+            "துா": 29,
+            "நுா": 10,
+            "னுா": 6,
+            "ஸோ": 4,
+            "சா்": 1,
+            "வா்": 8,
+            "யிா்": 1,
+            "ஸு": 27,
+            "னாா்": 1,
+            "டா்": 7,
+            "தோ்": 4,
+            "பிாி": 2,
+            "ஸூ": 3,
+            "ஶ்": 21,
+            "ஶ": 7,
+            "ஹு": 9,
+            "ஹூ": 11,
+            "கி்": 1,
+            "ஷை": 11,
+            "மா்": 2,
+            "மி்": 1,
+            "லூா்": 2,
+            "கைை": 1,
+            "ஞா்": 1,
+            "ஶா": 8,
+            "பா்": 2,
+            "ஆா்": 1,
+            "டி்": 1,
+            "தி்": 2,
+            "தாா்": 2,
+            "ளாா்": 2,
+            "இ்": 1,
+            "யா்": 2,
+            "ளா்": 3,
+            "௧": 2,
+            "ஸொ": 1,
+            "எெ": 1,
+            "வீா்": 1,
+            "ரூா்": 2,
+            "சு்": 1,
+            "ளை்": 1,
+            "பிே": 2,
+            "ஸெ": 2,
+            "னா்": 3,
+            "கொே": 1,
+            "தூா்": 1,
+            "சாி": 1,
+            "ஷு": 13,
+            "ளி்": 2,
+            "சோ்": 1,
+            "னாா": 1,
+            "ஜொ": 7,
+            "தாெ": 1,
+            "தீா்": 2,
+            "ஸே": 4,
+            "டாா்": 1,
+            "லி்": 1,
+            "ஷெ": 8,
+            "கா்": 1,
+            "யைி": 1,
+            "நிா்": 1,
+            "லா்": 1,
+            "க்ெ": 1,
+            "சூா்": 1,
+            "ரா்": 1,
+            "ஸௌ": 2,
+            "தா்": 1,
+            "ரூா": 1,
+            "யூா்": 1,
+            "ச்்": 1,
+            "வௌ்": 1,
+            "ஹொ": 9,
+            "௪": 1,
+            "௬": 1
+          }
+        },
+        "missing": [
+          "ஙா",
+          "ஙி",
+          "ஙீ",
+          "ஙு",
+          "ஙூ",
+          "ஙெ",
+          "ஙே",
+          "ஙை",
+          "ஙொ",
+          "ஙோ",
+          "ஙௌ",
+          "ஞி",
+          "ஞூ",
+          "ஞெ",
+          "ஞே",
+          "ஞோ",
+          "ஞௌ",
+          "டௌ",
+          "ணௌ",
+          "யௌ",
+          "லௌ",
+          "ழூ",
+          "ழொ",
+          "ழௌ",
+          "ளௌ",
+          "றௌ",
+          "னௌ"
+        ],
+        "missing_details": [
+          {
+            "letter": "ஙா",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙி",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙீ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙு",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙூ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙெ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙே",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙை",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙொ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙோ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஙௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞி",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞூ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞெ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞே",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞோ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ஞௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "டௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ணௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "யௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "லௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ழூ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ழொ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ழௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "ளௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "றௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          },
+          {
+            "letter": "னௌ",
+            "category": "உயிர்மெய்யெழுத்து",
+            "found_in_sentence_tokens": false,
+            "example_token": null,
+            "example_sentence_id": null
+          }
+        ]
+      }
+    },
+    "combined_bytes": 84854514,
+    "limit_per_mode": 20000000,
+    "limit_combined": 40000000
+  },
+  "details": {
+    "modern": {
+      "sent_review": {
+        "stats": {
+          "no_terminal_punctuation": 15500,
+          "latin_heavy": 33,
+          "kept": 15467,
+          "original": 15500
+        },
+        "examples": {
+          "latin_heavy": [
+            {
+              "id": "mod_374d33977786149b",
+              "text_preview": "ஆ <unintelligible> சேரிண்ணா சாத்துக்குடி எவ்ளோண்ணா"
+            },
+            {
+              "id": "mod_2111ef7ba295009f",
+              "text_preview": "ஆம் சொல்லுங்கள் மேடம் என்ன மேம் என்ன <unintelligible>"
+            },
+            {
+              "id": "mod_4120462e60357daa",
+              "text_preview": "ஓகே <unintelligible> தேங்க்யூ"
+            },
+            {
+              "id": "mod_b2f50619bd211946",
+              "text_preview": "ஆ சரிங்க <unintelligible> ஆ"
+            },
+            {
+              "id": "mod_c3cc48395bd3ac2e",
+              "text_preview": "இன்றைக்கு <unintelligible> வானிலை முன்னறிவிப்பு என்ன"
+            },
+            {
+              "id": "mod_cea296030015f769",
+              "text_preview": "கற்றுக்கிட்டா நல்லா <unintelligible> இருக்கும்"
+            },
+            {
+              "id": "mod_4c37053212740887",
+              "text_preview": "ஒரு <unintelligible> எப்படி இருந்தாலும் ஃபிஃப்ட்டின்"
+            },
+            {
+              "id": "mod_606137af837e10e2",
+              "text_preview": "சொல்லுறது அதான் <unintelligible> இருக்கிறது"
+            }
+          ]
+        }
+      },
+      "dup_info": {
+        "original_records": 10488,
+        "original_distinct_nfc_words": 10488,
+        "duplicate_groups": 0,
+        "extra_duplicate_records": 0,
+        "examples": []
+      },
+      "word_info": {
+        "stats": {
+          "tokens_total": 255890,
+          "unique_words": 45423,
+          "empty_transliteration": 0,
+          "roundtrip_mismatch": 109,
+          "tamil_in_transliteration": 0,
+          "mixed_provenance": 0,
+          "manual_review_flags": 36870,
+          "ids_unchanged": 10488,
+          "ids_changed": 0,
+          "new_words": 34935
+        },
+        "roundtrip_mismatch_examples": [
+          {
+            "word": "குடிச்சிங்கன்னால்அது",
+            "transliteration": "ghuḍhijhjhiṅghaṉṉāladhu",
+            "roundtrip": "குடிச்சிங்கன்னாலது"
+          },
+          {
+            "word": "இஎஸ்ஐசி",
+            "transliteration": "iesaijhi",
+            "roundtrip": "இஎஸைசி"
+          },
+          {
+            "word": "எல்லாேரும்",
+            "transliteration": "ellāēruṁ",
+            "roundtrip": "எல்லாஏரும்"
+          },
+          {
+            "word": "நெட்ஒர்க்",
+            "transliteration": "neḍhorgh",
+            "roundtrip": "நெடொர்க்"
+          },
+          {
+            "word": "வாட்ஸ்அப்",
+            "transliteration": "vāḍhsabh",
+            "roundtrip": "வாட்ஸப்"
+          },
+          {
+            "word": "பிஆர்ஏஎன்",
+            "transliteration": "bhiārēeṉ",
+            "roundtrip": "பிஆரேஎன்"
+          },
+          {
+            "word": "வந்தஉடனே",
+            "transliteration": "vandhauḍhaṉē",
+            "roundtrip": "வந்தௌடனே"
+          },
+          {
+            "word": "என்எஸ்பி",
+            "transliteration": "eṉesbhi",
+            "roundtrip": "எனெஸ்பி"
+          },
+          {
+            "word": "எல்லாேருமே",
+            "transliteration": "ellāērumē",
+            "roundtrip": "எல்லாஏருமே"
+          },
+          {
+            "word": "எல்லாேருகிட்டயும்",
+            "transliteration": "ellāērughiḍhḍhayuṁ",
+            "roundtrip": "எல்லாஏருகிட்டயும்"
+          },
+          {
+            "word": "வாட்ஸ்ஆப்பில்",
+            "transliteration": "vāḍhsābhbhil",
+            "roundtrip": "வாட்ஸாப்பில்"
+          },
+          {
+            "word": "ஃபோட்டாே",
+            "transliteration": "ḥbhōḍhḍhāē",
+            "roundtrip": "ஃபோட்டாஏ"
+          },
+          {
+            "word": "வாட்ஸ்ஆப்",
+            "transliteration": "vāḍhsābh",
+            "roundtrip": "வாட்ஸாப்"
+          },
+          {
+            "word": "ஸ்கெட்ச்அப்",
+            "transliteration": "sgheḍhjhabh",
+            "roundtrip": "ஸ்கெட்சப்"
+          },
+          {
+            "word": "பண்ணு்றதில்ல",
+            "transliteration": "bhaṇṇuṟadhilla",
+            "roundtrip": "பண்ணுறதில்ல"
+          },
+          {
+            "word": "இபிஎஃப்ஓ",
+            "transliteration": "ibhieḥbhō",
+            "roundtrip": "இபிஎஃபோ"
+          },
+          {
+            "word": "டிஸ்அட்வான்டேஜ்",
+            "transliteration": "ḍhisaḍhvāṉḍhēj",
+            "roundtrip": "டிஸட்வான்டேஜ்"
+          },
+          {
+            "word": "டிஸ்அன்டவான்",
+            "transliteration": "ḍhisaṉḍhavāṉ",
+            "roundtrip": "டிஸன்டவான்"
+          },
+          {
+            "word": "டிஸ்அட்வான்டேஜ்ன்னு",
+            "transliteration": "ḍhisaḍhvāṉḍhējṉṉu",
+            "roundtrip": "டிஸட்வான்டேஜ்ன்னு"
+          },
+          {
+            "word": "ஆர்எக்ஸ்",
+            "transliteration": "āreghs",
+            "roundtrip": "ஆரெக்ஸ்"
+          }
+        ],
+        "manual_review_examples": [
+          {
+            "word": "பறக்கும்",
+            "transliteration": "bhaṟaghghuṁ"
+          },
+          {
+            "word": "வளையங்கள்",
+            "transliteration": "vaḷaiyaṅghaḷ"
+          },
+          {
+            "word": "என்பது",
+            "transliteration": "eṉbhadhu"
+          },
+          {
+            "word": "வளையங்களைப்",
+            "transliteration": "vaḷaiyaṅghaḷaibh"
+          },
+          {
+            "word": "போன்ற",
+            "transliteration": "bhōṉṟa"
+          },
+          {
+            "word": "நிகழ்வாகும்",
+            "transliteration": "nighaḻvāghuṁ"
+          },
+          {
+            "word": "நடனக்",
+            "transliteration": "naḍhaṉagh"
+          },
+          {
+            "word": "கலைஞர்",
+            "transliteration": "ghalaiñar"
+          },
+          {
+            "word": "ஸ்விங்கிங்",
+            "transliteration": "sviṅghiṅ"
+          },
+          {
+            "word": "போது",
+            "transliteration": "bhōdhu"
+          },
+          {
+            "word": "தொடர்ச்சியான",
+            "transliteration": "dhoḍharjhjhiyāṉa"
+          },
+          {
+            "word": "சண்டைகளை",
+            "transliteration": "jhaṇḍhaighaḷai"
+          },
+          {
+            "word": "நிகழ்த்துகிறார்",
+            "transliteration": "nighaḻdhdhughiṟār"
+          },
+          {
+            "word": "பே",
+            "transliteration": "bhē"
+          },
+          {
+            "word": "வங்கிக்",
+            "transliteration": "vaṅghigh"
+          },
+          {
+            "word": "கணக்கை",
+            "transliteration": "ghaṇaghghai"
+          },
+          {
+            "word": "சேர்க்க",
+            "transliteration": "jhērghgha"
+          },
+          {
+            "word": "ஹெச்டிபி",
+            "transliteration": "hejhḍhibhi"
+          },
+          {
+            "word": "ஃபினான்ஸ்",
+            "transliteration": "ḥbhiṉāṉs"
+          },
+          {
+            "word": "பங்குகளில்",
+            "transliteration": "bhaṅghughaḷil"
+          }
+        ]
+      }
+    },
+    "traditional": {
+      "sent_review": {
+        "stats": {
+          "no_terminal_punctuation": 666,
+          "latin_heavy": 66,
+          "very_long": 18,
+          "url_or_email": 15,
+          "kept": 17924,
+          "original": 18000
+        },
+        "examples": {
+          "latin_heavy": [
+            {
+              "id": "trd_bf36559dac6b64e8",
+              "text_preview": "[[படிமம்ஃKipling swastika.svg|right|framed|இடதுபுறம் திரும்பியிருக்கும் ஸ்வஸ்த்திக்கா]]"
+            },
+            {
+              "id": "trd_b9d999af6181c704",
+              "text_preview": "சிறுக்கி சீனி கட்டி சிணுங்கி சிங்காரி பாடல் வரிகள் தமிழ் மொழியில்.In Tamil, Siriki Song mu"
+            },
+            {
+              "id": "trd_7b617b1dacea6f06",
+              "text_preview": "| UngalKural: Tamil News | News in tamil | Tamil News Live | Breaking News Headlines, Late"
+            },
+            {
+              "id": "trd_95e145c02b8579df",
+              "text_preview": "இன்று OAE (Otoacoustic Emissions) போன்ற நுட்பமான காது சோதிக்கும் முறைகள் வந்துவிட்டன."
+            },
+            {
+              "id": "trd_41b30376981c4de6",
+              "text_preview": "<span class=\"highlight\">உன்னில்</span> நான்!!"
+            },
+            {
+              "id": "trd_6562af822b348c80",
+              "text_preview": "- கீர்த்தனா.ஆர் Consenting to bed Capture movie opportunity Tejasvi || படுக்கைக்கு சம்மதித"
+            },
+            {
+              "id": "trd_919a380100e053ee",
+              "text_preview": "Sri Batuka Bhairava Stavaraja (Ashtottara Shatanama Stotram cha) - ஶ்ரீ ப3டுகபை4ரவ ஸ்தவராஜ"
+            },
+            {
+              "id": "trd_3ba0bf6f0d5b78b2",
+              "text_preview": "இதற்க்கு Intex Avatar என பெயரிட்டு உள்ளனர்."
+            }
+          ],
+          "url_or_email": [
+            {
+              "id": "trd_7796cf753ed6f986",
+              "text_preview": "எனவே https://tnepass.tnega.org /#/user/pass என்ற இணையதளம் மூலம் இ - பாஸ் பெறலாம்.இவ்வாறு த"
+            },
+            {
+              "id": "trd_c3db99adb45e5ee6",
+              "text_preview": "மட்டக்களப்பின் கடலோர பகுதியில் வாழும் ஆதிக்குடி சமூகத்தினர் வறுமையில் வாடுவதுடன் ஊட்டச்சத்"
+            },
+            {
+              "id": "trd_a851c5383ec4e18a",
+              "text_preview": "\"https://ta.wikipedia.org/w/index.php?title=மொழிமுதல்_குற்றியலுகரம்&oldid=2746348\" இருந்து"
+            },
+            {
+              "id": "trd_f51a6c312e5539c2",
+              "text_preview": "\"https://ta.wikipedia.org/w/index.php?title=அல்டாமிராக்_குகை&oldid=2695749\" இருந்து மீள்வி"
+            },
+            {
+              "id": "trd_312a4432e48b576f",
+              "text_preview": "\"https://ta.wikipedia.org/w/index.php?title=கிளாமங்கலம்_ஊராட்சி&oldid=2700858\" இருந்து மீள"
+            },
+            {
+              "id": "trd_60de1d9880970bea",
+              "text_preview": "'அப்பால்தமிழ்' (www.appaaltamil.com) இணையத்தளத்தில் தொடர்கதையாக வந்தது.அந்த நாவலும்கூட 'நி"
+            },
+            {
+              "id": "trd_6f590bf5de839eef",
+              "text_preview": "https://incometaxindiaefiling.gov.in என்ற இணையதளத்தில், ஆதார் மற்றும் பான் கார்டு எண்ணைக் "
+            },
+            {
+              "id": "trd_19274eb72f98e5f9",
+              "text_preview": "கடந்த ஏப்ரல் மாதம் 17 தேதி NRHM அலுவலகத்தில் இருந்து கூடுதல் இயக்குனர் அவர்களால் additiona"
+            }
+          ]
+        }
+      },
+      "dup_info": {
+        "original_records": 10403,
+        "original_distinct_nfc_words": 10403,
+        "duplicate_groups": 0,
+        "extra_duplicate_records": 0,
+        "examples": []
+      },
+      "word_info": {
+        "stats": {
+          "tokens_total": 196281,
+          "unique_words": 60488,
+          "empty_transliteration": 0,
+          "roundtrip_mismatch": 235,
+          "tamil_in_transliteration": 0,
+          "mixed_provenance": 0,
+          "manual_review_flags": 51574,
+          "ids_unchanged": 10402,
+          "ids_changed": 0,
+          "new_words": 50086
+        },
+        "roundtrip_mismatch_examples": [
+          {
+            "word": "யுபிஎஸ்இ",
+            "transliteration": "yubhiesi",
+            "roundtrip": "யுபிஎஸி"
+          },
+          {
+            "word": "கருவிகளில்ஏற்படுவதில்லை",
+            "transliteration": "gharuvighaḷilēṟbhaḍhuvadhillai",
+            "roundtrip": "கருவிகளிலேற்படுவதில்லை"
+          },
+          {
+            "word": "பிஎல்ஆர்",
+            "transliteration": "bhielār",
+            "roundtrip": "பிஎலார்"
+          },
+          {
+            "word": "படங்களி்ல்",
+            "transliteration": "bhaḍhaṅghaḷil",
+            "roundtrip": "படங்களில்"
+          },
+          {
+            "word": "விவசாயச்்",
+            "transliteration": "vivajhāyajh",
+            "roundtrip": "விவசாயச்"
+          },
+          {
+            "word": "தொடா்பான",
+            "transliteration": "dhoḍhābhāṉa",
+            "roundtrip": "தொடாபான"
+          },
+          {
+            "word": "தென்அமெரிக்கா",
+            "transliteration": "dheṉamerighghā",
+            "roundtrip": "தெனமெரிக்கா"
+          },
+          {
+            "word": "வில்லியனுார்",
+            "transliteration": "villiyaṉuār",
+            "roundtrip": "வில்லியனுஆர்"
+          },
+          {
+            "word": "மேலுாரைச்",
+            "transliteration": "mēluāraijh",
+            "roundtrip": "மேலுஆரைச்"
+          },
+          {
+            "word": "கடலுார்",
+            "transliteration": "ghaḍhaluār",
+            "roundtrip": "கடலுஆர்"
+          },
+          {
+            "word": "வேலுார்",
+            "transliteration": "vēluār",
+            "roundtrip": "வேலுஆர்"
+          },
+          {
+            "word": "பெரம்பலுார்",
+            "transliteration": "bheraṁbhaluār",
+            "roundtrip": "பெரம்பலுஆர்"
+          },
+          {
+            "word": "ஓம்",
+            "transliteration": "ōṁ",
+            "roundtrip": "ௐ"
+          },
+          {
+            "word": "புறாக்கல்உட்டை",
+            "transliteration": "bhuṟāghghaluḍhḍhai",
+            "roundtrip": "புறாக்கலுட்டை"
+          },
+          {
+            "word": "கோடியாகஇருந்த",
+            "transliteration": "ghōḍhiyāghairundha",
+            "roundtrip": "கோடியாகைருந்த"
+          },
+          {
+            "word": "குர்ஆன்",
+            "transliteration": "ghurāṉ",
+            "roundtrip": "குரான்"
+          },
+          {
+            "word": "ஜனாாதிபதியானார்",
+            "transliteration": "jaṉāādhibhadhiyāṉār",
+            "roundtrip": "ஜனாஆதிபதியானார்"
+          },
+          {
+            "word": "தகவல்ஆர்வலர்களுக்கு",
+            "transliteration": "dhaghavalārvalarghaḷughghu",
+            "roundtrip": "தகவலார்வலர்களுக்கு"
+          },
+          {
+            "word": "அன்றையஉருசியப்",
+            "transliteration": "aṉṟaiyaurujhiyabh",
+            "roundtrip": "அன்றையௌருசியப்"
+          },
+          {
+            "word": "கல்லுாரிகளுக்கு",
+            "transliteration": "ghalluārighaḷughghu",
+            "roundtrip": "கல்லுஆரிகளுக்கு"
+          }
+        ],
+        "manual_review_examples": [
+          {
+            "word": "இதுகுறித்து",
+            "transliteration": "idhughuṟidhdhu"
+          },
+          {
+            "word": "அமெரிக்கன்",
+            "transliteration": "amerighghaṉ"
+          },
+          {
+            "word": "ஒழுங்குமுறை",
+            "transliteration": "oḻuṅghumuṟai"
+          },
+          {
+            "word": "சர்வதேச",
+            "transliteration": "jharvadhējha"
+          },
+          {
+            "word": "விவகாரங்களின்",
+            "transliteration": "vivaghāraṅghaḷiṉ"
+          },
+          {
+            "word": "துணைத்",
+            "transliteration": "dhuṇaidh"
+          },
+          {
+            "word": "தலைவர்",
+            "transliteration": "dhalaivar"
+          },
+          {
+            "word": "வில்கின்சன்",
+            "transliteration": "vilghiṉjhaṉ"
+          },
+          {
+            "word": "கூறுகையில்",
+            "transliteration": "ghūṟughaiyil"
+          },
+          {
+            "word": "உலக",
+            "transliteration": "ulagha"
+          },
+          {
+            "word": "நாடுகளுக்கு",
+            "transliteration": "nāḍhughaḷughghu"
+          },
+          {
+            "word": "பயணத்தை",
+            "transliteration": "bhayaṇadhdhai"
+          },
+          {
+            "word": "எளிதாக்குவதும்",
+            "transliteration": "eḷidhāghghuvadhuṁ"
+          },
+          {
+            "word": "புதிய",
+            "transliteration": "bhudhiya"
+          },
+          {
+            "word": "வழித்தடங்களும்",
+            "transliteration": "vaḻidhdhaḍhaṅghaḷuṁ"
+          },
+          {
+            "word": "விருப்பங்களும்",
+            "transliteration": "virubhbhaṅghaḷuṁ"
+          },
+          {
+            "word": "செயல்பாட்டுக்கு",
+            "transliteration": "jheyalbhāḍhḍhughghu"
+          },
+          {
+            "word": "கண்ணப்பர்",
+            "transliteration": "ghaṇṇabhbhar"
+          },
+          {
+            "word": "மீது",
+            "transliteration": "mīdhu"
+          },
+          {
+            "word": "கற்களைச்",
+            "transliteration": "ghaṟghaḷaijh"
+          }
+        ]
+      }
+    }
+  }
+}

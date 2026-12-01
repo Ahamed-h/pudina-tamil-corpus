@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "corpus_version": "0.1.0",
+  "language_mode": "traditional",
+  "extraction_date": "2026-12-01",
+  "generated_at_utc": "2026-12-01T04:23:14.595936+00:00",
+  "sentence_count": 17924,
+  "unique_word_count": 10100,
+  "total_word_occurrences": 135479,
+  "sources": [
+    "Mozhi-TamilCorpus:hf:ai4bharat/IndicCorpV2"
+  ],
+  "licenses": [
+    "CC0-1.0"
+  ],
+  "audio_downloaded": false,
+  "encoding": "UTF-8",
+  "normalization": "NFC",
+  "files": {
+    "sentences.jsonl": {
+      "size_bytes": 12008023,
+      "records": 17924
+    },
+    "words.jsonl": {
+      "size_bytes": 7989152,
+      "records": 10100
+    }
+  },
+  "total_data_bytes_excluding_manifest": 19997175,
+  "total_size_bytes": 19997899,
+  "total_size_mb_decimal": 19.9979
+}

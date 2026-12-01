@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "corpus_version": "0.1.0",
+  "language_mode": "modern",
+  "extraction_date": "2026-12-01",
+  "generated_at_utc": "2026-12-01T04:23:14.593161+00:00",
+  "sentence_count": 15467,
+  "unique_word_count": 7779,
+  "total_word_occurrences": 207441,
+  "sources": [
+    "IndicVoices-Tamil"
+  ],
+  "licenses": [
+    "CC-BY-4.0"
+  ],
+  "audio_downloaded": false,
+  "encoding": "UTF-8",
+  "normalization": "NFC",
+  "files": {
+    "sentences.jsonl": {
+      "size_bytes": 12297401,
+      "records": 15467
+    },
+    "words.jsonl": {
+      "size_bytes": 7699821,
+      "records": 7779
+    }
+  },
+  "total_data_bytes_excluding_manifest": 19997222,
+  "total_size_bytes": 19997916,
+  "total_size_mb_decimal": 19.9979
+}

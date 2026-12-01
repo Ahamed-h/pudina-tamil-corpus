@@ -1,0 +1,93 @@
+{
+  "registry_version": "1.0.0",
+  "last_updated": "2026-11-30",
+  "sources": {
+    "IndicVoices-Tamil": {
+      "name": "AI4Bharat IndicVoices (Tamil)",
+      "url": "https://huggingface.co/datasets/ai4bharat/IndicVoices",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "AI4Bharat, IIT Madras, Bhashini, MeitY, Nilekani Philanthropies",
+      "paper": "arXiv:2403.01926",
+      "commercial_use": true,
+      "share_alike": false,
+      "derivative_works_allowed": true,
+      "audio_in_corpus": false,
+      "language_mode": "modern"
+    },
+    "Mozhi-TamilCorpus": {
+      "name": "mozhi-ai Tamil Corpus (curated, text-only)",
+      "url": "https://huggingface.co/datasets/mozhi-ai/tamil-corpus",
+      "license": "per-row: CC0-1.0 / CC-BY-SA-4.0 / Public Domain / ODC-BY",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "mozhi-ai; original source and licence preserved in every sentence record",
+      "commercial_use": true,
+      "share_alike": "conditional",
+      "derivative_works_allowed": true,
+      "language_mode": "traditional",
+      "note": "Curated non-OCR Tamil text (IndicCorpV2 news, Wikipedia, Project Madurai, web). Streamed; text split into sentences. Per-row licence is carried onto every record; CC BY-SA rows are flagged with redistribution_note."
+    },
+    "IndicCorpV2-Tamil": {
+      "name": "AI4Bharat IndicCorp v2 (Tamil, direct stream)",
+      "url": "https://huggingface.co/datasets/ai4bharat/IndicCorpV2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "AI4Bharat / IIT Madras",
+      "commercial_use": true,
+      "share_alike": false,
+      "derivative_works_allowed": true,
+      "language_mode": "traditional",
+      "note": "tam_Taml split, streamed text-only; used when the curated mozhi corpus needs supplementing."
+    },
+    "Kalaisol-TamilDictionary": {
+      "name": "Kalaisol Tamil-English Word Graph (dictionary headwords)",
+      "url": "https://huggingface.co/datasets/godisai-in/kalaisol-tamil-dataset",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Kalaisol contributors (dictionary sources listed upstream)",
+      "commercial_use": true,
+      "share_alike": true,
+      "derivative_works_allowed": true,
+      "language_mode": "traditional",
+      "redistribution_note": "ShareAlike: CC BY-SA 4.0",
+      "note": "Bounded Tamil headword enrichment for words.jsonl only; capacity capped and corpus-derived words keep priority."
+    },
+    "TamilWikisource-CC0": {
+      "name": "Tamil Wikisource (CC0 and Public Domain pages)",
+      "url": "https://ta.wikisource.org/",
+      "license": "CC0-1.0 / Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Tamil Wikisource contributors / Tamil Nadu Government (PD-TamilGov)",
+      "commercial_use": true,
+      "share_alike": false,
+      "derivative_works_allowed": true,
+      "language_mode": "traditional",
+      "note": "Only pages tagged PD-TamilGov, CC0, PD-old, or PD-author included. Modern editorial annotations excluded."
+    },
+    "ProjectMadurai-PD": {
+      "name": "Project Madurai (Public Domain classical texts)",
+      "url": "https://www.projectmadurai.org/",
+      "license": "Public Domain",
+      "license_url": "https://www.projectmadurai.org/",
+      "attribution": "Project Madurai (original attribution header preserved per text record)",
+      "commercial_use": true,
+      "share_alike": false,
+      "derivative_works_allowed": true,
+      "language_mode": "traditional",
+      "note": "PD basis: Project Madurai FAQ 3.3 (works older than ~75 years after the author's death, or included with consent). Classical-title allowlist plus whole-page restriction-phrase scan; modern translated texts with explicit no-reproduction clauses excluded."
+    },
+    "TamilWikipedia": {
+      "name": "Tamil Wikipedia (fallback source)",
+      "url": "https://ta.wikipedia.org/",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia contributors",
+      "commercial_use": true,
+      "share_alike": true,
+      "derivative_works_allowed": true,
+      "language_mode": "traditional",
+      "redistribution_note": "ShareAlike: publicly redistributed derivative datasets must carry CC BY-SA 4.0 license.",
+      "included_as": "fallback_only"
+    }
+  }
+}
