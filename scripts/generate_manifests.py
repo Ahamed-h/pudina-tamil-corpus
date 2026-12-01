@@ -16,13 +16,9 @@ CORPUS_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(CORPUS_ROOT / "scripts"))
 
 from check_file_limits import (
-    COMBINED_BYTES,
-    HARD_BYTES,
     MB,
-    STOP_BYTES,
-    WARN_BYTES,
+    TRADITIONAL_HARD_BYTES,
     measure_all,
-    measure_non_corpus_files,
     verify_no_audio,
 )
 from calculate_frequencies import compute_mode_stats
@@ -30,6 +26,24 @@ from calculate_frequencies import compute_mode_stats
 REPORTS_DIR = CORPUS_ROOT / "reports"
 REPORTS_DIR.mkdir(exist_ok=True)
 LOG_DIR = CORPUS_ROOT / "logs"
+
+
+def measure_non_corpus_files() -> dict:
+    """Measure scripts, tests, reports and logs (excluded from the data budget)."""
+    result = {}
+    for category in ("scripts", "tests", "reports", "logs"):
+        directory = CORPUS_ROOT / category
+        total = 0
+        if directory.exists():
+            for p in directory.rglob("*"):
+                if p.is_file():
+                    total += p.stat().st_size
+        result[category] = total
+    readme = CORPUS_ROOT / "README.md"
+    result["README.md"] = readme.stat().st_size if readme.exists() else 0
+    requirements = CORPUS_ROOT / "requirements.txt"
+    result["requirements.txt"] = requirements.stat().st_size if requirements.exists() else 0
+    return result
 
 SCHEMA_VERSION = "1.0.0"
 CORPUS_VERSION = "0.1.0"
@@ -70,6 +84,12 @@ def generate_manifest(mode: str, stats: dict) -> dict:
         },
         "total_data_bytes_excluding_manifest": sent_size + word_size,
     }
+    if mode == "modern":
+        manifest["transliteration_type"] = "everyday_tanglish"
+        manifest["size_policy"] = {
+            "hard_limit_mb": None,
+            "note": "Modern corpus is not truncated to satisfy a 20 MB limit; retain all complete sourced records.",
+        }
 
     with open(manifest_path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
@@ -111,31 +131,31 @@ def write_storage_report(sizes: dict, non_corpus: dict, audio_clean: bool) -> No
         f"Generated: {datetime.now(timezone.utc).isoformat()}",
         "Unit convention: **Decimal MB** (1 MB = 1,000,000 bytes).",
         "",
-        "## Corpus Data Files (Counted Against 40 MB Budget)",
+        "## Corpus Data Files",
         "",
-        "| Language Mode | sentences.jsonl | words.jsonl | manifest.json | Mode Total | Hard Limit | Remaining | Status |",
-        "|---|---:|---:|---:|---:|---:|---:|---|",
+        "| Language Mode | sentences.jsonl | words.jsonl | manifest.json | Mode Total | Applicable Policy |",
+        "|---|---:|---:|---:|---:|---|",
     ]
     for mode in ("modern", "traditional"):
         info = sizes[mode]
         f = info["files"]
         tot = info["total_bytes"]
-        rem = HARD_BYTES - tot
-        status = "OK" if tot <= HARD_BYTES else "EXCEEDED"
-        if tot >= WARN_BYTES and tot <= HARD_BYTES:
-            status = "WARN (>16 MB)"
+        if mode == "modern":
+            policy = "No fixed cap; complete corpus retained"
+        else:
+            policy = "20.000 MB hard limit"
         lines.append(
             f"| {mode.capitalize()} | {f['sentences.jsonl']/MB:.3f} MB | "
             f"{f['words.jsonl']/MB:.3f} MB | {f['manifest.json']/MB:.3f} MB | "
-            f"**{tot/MB:.3f} MB** | 20.000 MB | {rem/MB:.3f} MB | {status} |"
+            f"**{tot/MB:.3f} MB** | {policy} |"
         )
 
     comb = sizes["combined_bytes"]
-    comb_rem = COMBINED_BYTES - comb
     lines.extend([
         "",
-        f"**Combined Corpus Size:** {comb/MB:.3f} MB / 40.000 MB ({100*comb/COMBINED_BYTES:.2f}% used, {comb_rem/MB:.3f} MB remaining)",
-        f"**Under 40 MB Budget:** {'YES' if comb <= COMBINED_BYTES else 'NO'}",
+        f"**Combined Corpus Size:** {comb/MB:.3f} MB (informational; no combined hard cap)",
+        f"**Traditional Limit Satisfied:** "
+        f"{'YES' if sizes['traditional']['total_bytes'] <= TRADITIONAL_HARD_BYTES else 'NO'}",
         f"**Audio Files Present:** {'NONE (Verified clean)' if audio_clean else 'AUDIO DETECTED'}",
         "",
         "## Non-Corpus Files (Excluded from Corpus Budget)",

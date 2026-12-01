@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "corpus_version": "0.2.0",
+  "corpus_version": "0.1.0",
   "language_mode": "modern",
   "extraction_date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T05:00:00+00:00",
+  "generated_at_utc": "2026-12-01T05:28:52.115412+00:00",
   "sentence_count": 15467,
-  "unique_word_count": 7779,
-  "total_word_occurrences": 207441,
+  "unique_word_count": 45423,
+  "total_word_occurrences": 255890,
   "sources": [
     "IndicVoices-Tamil"
   ],
@@ -16,22 +16,22 @@
   "audio_downloaded": false,
   "encoding": "UTF-8",
   "normalization": "NFC",
-  "transliteration_type": "everyday_tanglish",
   "files": {
     "sentences.jsonl": {
-      "size_bytes": 16204086,
+      "size_bytes": 15243790,
       "records": 15467
     },
     "words.jsonl": {
-      "size_bytes": 7221330,
-      "records": 7779
+      "size_bytes": 25037075,
+      "records": 45423
     }
   },
-  "total_data_bytes_excluding_manifest": 23425416,
-  "total_size_bytes": 23426180,
-  "total_size_mb_decimal": 23.4262,
+  "total_data_bytes_excluding_manifest": 40280865,
+  "transliteration_type": "everyday_tanglish",
   "size_policy": {
     "hard_limit_mb": null,
     "note": "Modern corpus is not truncated to satisfy a 20 MB limit; retain all complete sourced records."
-  }
+  },
+  "total_size_bytes": 40281773,
+  "total_size_mb_decimal": 40.2818
 }

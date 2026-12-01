@@ -1,12 +1,12 @@
 # Extraction Report
 
-Generated: 2026-12-01T04:23:14.641457+00:00
+Generated: 2026-12-01T05:28:52.166476+00:00
 
 ## Summary
 
 | Mode | Sentences | Unique Words | Data Size (MB) | Omitted/Rejected |
 |---|---:|---:|---:|---:|
-| Modern Tamil | 15,467 | 7,779 | 19.998 MB | 603 |
+| Modern Tamil | 15,467 | 45,423 | 40.282 MB | 603 |
 | Traditional Tamil | 17,924 | 10,100 | 19.998 MB | 1,141 |
 
 ## Omission Breakdown

@@ -1,27 +1,27 @@
 # Storage Report
 
-Generated: 2026-12-01T04:23:14.611739+00:00
+Generated: 2026-12-01T05:28:52.151685+00:00
 Unit convention: **Decimal MB** (1 MB = 1,000,000 bytes).
 
-## Corpus Data Files (Counted Against 40 MB Budget)
+## Corpus Data Files
 
-| Language Mode | sentences.jsonl | words.jsonl | manifest.json | Mode Total | Hard Limit | Remaining | Status |
-|---|---:|---:|---:|---:|---:|---:|---|
-| Modern | 12.297 MB | 7.700 MB | 0.001 MB | **19.998 MB** | 20.000 MB | 0.002 MB | WARN (>16 MB) |
-| Traditional | 12.008 MB | 7.989 MB | 0.001 MB | **19.998 MB** | 20.000 MB | 0.002 MB | WARN (>16 MB) |
+| Language Mode | sentences.jsonl | words.jsonl | manifest.json | Mode Total | Applicable Policy |
+|---|---:|---:|---:|---:|---|
+| Modern | 15.244 MB | 25.037 MB | 0.001 MB | **40.282 MB** | No fixed cap; complete corpus retained |
+| Traditional | 12.008 MB | 7.989 MB | 0.001 MB | **19.998 MB** | 20.000 MB hard limit |
 
-**Combined Corpus Size:** 39.996 MB / 40.000 MB (99.99% used, 0.004 MB remaining)
-**Under 40 MB Budget:** YES
+**Combined Corpus Size:** 60.280 MB (informational; no combined hard cap)
+**Traditional Limit Satisfied:** YES
 **Audio Files Present:** NONE (Verified clean)
 
 ## Non-Corpus Files (Excluded from Corpus Budget)
 
 | Category | Size (MB) | Size (Bytes) |
 |---|---:|---:|
-| scripts | 0.2181 MB | 218,098 |
-| tests | 0.0056 MB | 5,555 |
-| reports | 0.0692 MB | 69,209 |
-| logs | 0.5738 MB | 573,752 |
-| README.md | 0.0000 MB | 0 |
+| scripts | 0.1499 MB | 149,931 |
+| tests | 0.0367 MB | 36,678 |
+| reports | 0.0730 MB | 73,040 |
+| logs | 0.5736 MB | 573,627 |
+| README.md | 0.0035 MB | 3,538 |
 | requirements.txt | 0.0002 MB | 239 |
-| **Total Non-Corpus** | **0.8669 MB** | **866,853** |
+| **Total Non-Corpus** | **0.8371 MB** | **837,053** |
