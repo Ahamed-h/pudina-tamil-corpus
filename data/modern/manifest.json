@@ -3,7 +3,7 @@
   "corpus_version": "0.1.0",
   "language_mode": "modern",
   "extraction_date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T05:28:52.115412+00:00",
+  "generated_at_utc": "2026-12-01T05:49:20.479489+00:00",
   "sentence_count": 15467,
   "unique_word_count": 45423,
   "total_word_occurrences": 255890,
@@ -18,20 +18,20 @@
   "normalization": "NFC",
   "files": {
     "sentences.jsonl": {
-      "size_bytes": 15243790,
+      "size_bytes": 15243787,
       "records": 15467
     },
     "words.jsonl": {
-      "size_bytes": 25037075,
+      "size_bytes": 25037124,
       "records": 45423
     }
   },
-  "total_data_bytes_excluding_manifest": 40280865,
+  "total_data_bytes_excluding_manifest": 40280911,
   "transliteration_type": "everyday_tanglish",
   "size_policy": {
     "hard_limit_mb": null,
     "note": "Modern corpus is not truncated to satisfy a 20 MB limit; retain all complete sourced records."
   },
-  "total_size_bytes": 40281773,
+  "total_size_bytes": 40281819,
   "total_size_mb_decimal": 40.2818
 }

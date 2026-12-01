@@ -178,10 +178,15 @@ def extract_words_for_mode(
         key=lambda e: (-e["frequency"], e["word"]),
     )
 
-    # Measure remaining budget for words.jsonl (reserve 0.5 MB for manifest.json & safety)
+    # Measure remaining budget for words.jsonl.
+    # Modern is complete-corpus policy; Traditional retains the 20 MB per-mode limit.
     sent_bytes = sentences_path.stat().st_size
-    reserve_bytes = 500_000
-    max_words_bytes = max(0, HARD_BYTES - sent_bytes - reserve_bytes)
+    reserve_bytes = 500_000 if mode == "traditional" else 0
+    max_words_bytes = (
+        max(0, HARD_BYTES - sent_bytes - reserve_bytes)
+        if mode == "traditional"
+        else None
+    )
 
     written_words = 0
     omitted_words = 0
@@ -210,7 +215,7 @@ def extract_words_for_mode(
             if entry.get("redistribution_note"):
                 record["redistribution_note"] = entry["redistribution_note"]
             line_bytes = (json.dumps(record, ensure_ascii=False) + "\n").encode("utf-8")
-            if bytes_written + len(line_bytes) > max_words_bytes:
+            if max_words_bytes is not None and bytes_written + len(line_bytes) > max_words_bytes:
                 omitted_words += 1
                 continue
             out_f.write(line_bytes.decode("utf-8"))

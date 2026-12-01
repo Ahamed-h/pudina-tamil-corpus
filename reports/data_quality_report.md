@@ -1,6 +1,6 @@
 # Data Quality Report
 
-Generated: 2026-12-01T05:28:52.152624+00:00
+Generated: 2026-12-01T05:49:20.521810+00:00
 
 ## Modern Tamil (பேச்சுத் தமிழ்)
 
@@ -37,21 +37,21 @@ Generated: 2026-12-01T05:28:52.152624+00:00
 
 | Word | Frequency | Graphemes | Transliteration |
 |---|---:|---:|---|
-| வந்து | 11,089 | 3 | null |
-| ஒரு | 5,324 | 2 | null |
-| அந்த | 3,714 | 3 | null |
-| அது | 2,597 | 2 | null |
-| தான் | 2,578 | 2 | null |
-| நான் | 2,415 | 2 | null |
-| நம்ம | 2,309 | 3 | null |
-| மாதிரி | 2,084 | 3 | null |
-| ரொம்ப | 2,004 | 3 | null |
-| இந்த | 1,990 | 3 | null |
-| இப்போ | 1,634 | 3 | null |
-| இருக்கும் | 1,542 | 5 | null |
-| எனக்கு | 1,505 | 4 | null |
-| நாங்கள் | 1,395 | 4 | null |
-| இது | 1,369 | 2 | null |
+| வந்து | 11,089 | 3 | vandhu |
+| ஒரு | 5,324 | 2 | oru |
+| அந்த | 3,714 | 3 | andha |
+| அது | 2,597 | 2 | adhu |
+| தான் | 2,578 | 2 | dhaan |
+| நான் | 2,415 | 2 | naan |
+| நம்ம | 2,309 | 3 | namma |
+| மாதிரி | 2,084 | 3 | maadhiri |
+| ரொம்ப | 2,004 | 3 | romba |
+| இந்த | 1,990 | 3 | indha |
+| இப்போ | 1,634 | 3 | ippo |
+| இருக்கும் | 1,542 | 5 | irukkum |
+| எனக்கு | 1,505 | 4 | enakku |
+| நாங்கள் | 1,395 | 4 | naanga |
+| இது | 1,369 | 2 | idhu |
 
 ## Traditional Tamil (எழுத்துச் சொல்)
 
@@ -63,7 +63,7 @@ Generated: 2026-12-01T05:28:52.152624+00:00
 - **Licenses:** {'CC0-1.0': 17924}
 - **Unique speakers:** 0
 - **Unique articles/entries:** 0
-- **Manual review pending (sentences):** 17,924
+- **Manual review pending (sentences):** 17,922
 - **Transliteration status:** {'auto': 10100}
 
 ### Sentence Length Distribution (Grapheme Clusters)

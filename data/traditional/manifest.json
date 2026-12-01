@@ -3,7 +3,7 @@
   "corpus_version": "0.1.0",
   "language_mode": "traditional",
   "extraction_date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T05:28:52.117607+00:00",
+  "generated_at_utc": "2026-12-01T05:49:20.482369+00:00",
   "sentence_count": 17924,
   "unique_word_count": 10100,
   "total_word_occurrences": 135479,
@@ -18,7 +18,7 @@
   "normalization": "NFC",
   "files": {
     "sentences.jsonl": {
-      "size_bytes": 12008023,
+      "size_bytes": 12008022,
       "records": 17924
     },
     "words.jsonl": {
@@ -26,7 +26,7 @@
       "records": 10100
     }
   },
-  "total_data_bytes_excluding_manifest": 19997175,
-  "total_size_bytes": 19997899,
+  "total_data_bytes_excluding_manifest": 19997174,
+  "total_size_bytes": 19997898,
   "total_size_mb_decimal": 19.9979
 }

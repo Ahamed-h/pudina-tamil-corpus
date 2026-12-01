@@ -112,7 +112,11 @@ def compute_mode_stats(mode: str) -> dict:
                         "word": rec.get("tamil_word"),
                         "frequency": freq,
                         "grapheme_count": gc,
-                        "transliteration": rec.get("transliteration"),
+                        "transliteration": (
+                            rec.get("tanglish")
+                            if rec.get("tanglish")
+                            else rec.get("transliteration")
+                        ),
                     })
 
     stats = {

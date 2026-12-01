@@ -1,6 +1,6 @@
 # Storage Report
 
-Generated: 2026-12-01T05:28:52.151685+00:00
+Generated: 2026-12-01T05:49:20.520056+00:00
 Unit convention: **Decimal MB** (1 MB = 1,000,000 bytes).
 
 ## Corpus Data Files
@@ -18,10 +18,10 @@ Unit convention: **Decimal MB** (1 MB = 1,000,000 bytes).
 
 | Category | Size (MB) | Size (Bytes) |
 |---|---:|---:|
-| scripts | 0.1499 MB | 149,931 |
+| scripts | 0.1421 MB | 142,052 |
 | tests | 0.0367 MB | 36,678 |
-| reports | 0.0730 MB | 73,040 |
-| logs | 0.5736 MB | 573,627 |
-| README.md | 0.0035 MB | 3,538 |
+| reports | 0.0744 MB | 74,404 |
+| logs | 5.3148 MB | 5,314,751 |
+| README.md | 0.0035 MB | 3,546 |
 | requirements.txt | 0.0002 MB | 239 |
-| **Total Non-Corpus** | **0.8371 MB** | **837,053** |
+| **Total Non-Corpus** | **5.5717 MB** | **5,571,670** |

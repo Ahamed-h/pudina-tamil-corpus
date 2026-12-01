@@ -13,9 +13,9 @@ No audio is included.
 
 | Mode | Sentences | Unique words | Data size |
 |---|---:|---:|---:|
-| Modern | 15,467 | 7,779 | 23.426 MB |
+| Modern | 15,467 | 45,423 | 40.282 MB |
 | Traditional | 17,924 | 10,100 | 19.998 MB |
-| **Total** | **33,391** | **17,879** | **43.424 MB** |
+| **Total** | **33,391** | **mode-specific** | **60.280 MB** |
 
 Sizes use decimal MB (1 MB = 1,000,000 bytes) and include each mode's `sentences.jsonl`, `words.jsonl`, and `manifest.json`.
 

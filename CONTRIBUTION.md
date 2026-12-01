@@ -7,7 +7,9 @@ Thanks for helping improve the corpus. Please keep changes small, verifiable and
 - Do not add audio, video or binary media to this repository.
 - Do not commit secrets (HF tokens, API keys, credentials).
 - Keep `modern` and `traditional` modes strictly separate.
-- Preserve the two hard limits: **20 MB per mode**, **40 MB combined**. Only `sentences.jsonl`, `words.jsonl` and `manifest.json` count toward them.
+- Preserve the Modern complete-corpus policy and the Traditional **20 MB per-mode limit**.
+- Combined corpus size is informational and has no hard cap.
+- Only `sentences.jsonl`, `words.jsonl` and `manifest.json` count toward applicable per-mode limits.
 - Preserve UTF-8 encoding without BOM, LF line endings and NFC normalization for all data files.
 - Never overwrite a correct record to "fit" a size limit — report the issue instead.
 

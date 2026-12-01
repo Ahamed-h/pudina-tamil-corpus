@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Literal
 
 MB = 1_000_000
+HARD_BYTES = 20 * MB
 TRADITIONAL_HARD_BYTES = 20 * MB
 WARN_BYTES = 16 * MB
 STOP_BYTES = 18 * MB
