@@ -2,22 +2,29 @@
 
 A local, text-only Tamil corpus for Pudina — an Android-first Tamil typing-learning application.
 
-This repository contains the **reviewed corpus** with two independent language modes:
+This repository contains two independent language modes:
 
-- **Modern Tamil** (பேச்சுத் தமிழ்) — spoken/conversational Tamil from AI4Bharat IndicVoices.
-- **Traditional Tamil** (எழுத்துச் சொல்) — written Tamil from the curated [mozhi-ai Tamil Corpus](https://huggingface.co/datasets/mozhi-ai/tamil-corpus) (IndicCorpV2 news/web text, streamed and split into sentences).
+- **Modern Tamil** (பேச்சுத் தமிழ்) — spoken/conversational Tamil from AI4Bharat IndicVoices, with everyday Tanglish support.
+- **Traditional Tamil** (எழுத்துச் சொல்) — written Tamil from the curated [mozhi-ai Tamil Corpus](https://huggingface.co/datasets/mozhi-ai/tamil-corpus) (IndicCorpV2 news/web text).
 
-No audio is included. No cloud uploads or automated extraction run from this repository.
+No audio is included.
 
 ## Corpus summary
 
 | Mode | Sentences | Unique words | Data size |
 |---|---:|---:|---:|
-| Modern | 15,467 | 7,779 | 19.998 MB |
+| Modern | 15,467 | 7,779 | 23.426 MB |
 | Traditional | 17,924 | 10,100 | 19.998 MB |
-| **Total** | **33,391** | **17,879** | **39.996 MB** |
+| **Total** | **33,391** | **17,879** | **43.424 MB** |
 
-Size limits (decimal MB, 1 MB = 1,000,000 bytes): 20 MB per mode, 40 MB combined. Only `sentences.jsonl`, `words.jsonl` and `manifest.json` count toward these limits.
+Sizes use decimal MB (1 MB = 1,000,000 bytes) and include each mode's `sentences.jsonl`, `words.jsonl`, and `manifest.json`.
+
+### Size policy
+
+- **Modern:** no fixed 20 MB cap. Keep the complete sourced corpus; do not truncate records solely to meet a size target.
+- **Traditional:** retain the 20 MB per-mode limit unless the project policy is deliberately changed.
+- **Combined size:** informational only; there is no 40 MB combined hard cap.
+- Size checks must not block a complete Modern corpus because it exceeds 20 MB.
 
 ## Folder structure
 
@@ -36,47 +43,17 @@ pudina-tamil-corpus/
 │       └── source_registry.json
 ├── scripts/                 # extraction, validation and report tooling
 ├── tests/                   # pytest suite
-├── reports/                 # quality, uniqueness, alphabet and transliteration reports
-├── review_summary.json      # final review figures and validation results
-├── review_details.json      # detailed review evidence
+├── reports/                 # quality and provenance reports
 └── requirements.txt
 ```
 
 ## JSONL schemas
 
-**Sentence record** (`sentences.jsonl`):
-```json
-{
-  "id": "mod_...",
-  "text": "தமிழ் உரை",
-  "language_mode": "modern",
-  "source_dataset": "...",
-  "source_record_id": "...",
-  "source_url": "...",
-  "license": "...",
-  "grapheme_count": 0,
-  "review_status": "pending"
-}
-```
+**Sentence records** contain a stable ID, Tamil sentence text, language mode, source/provenance metadata, grapheme count, and review status. Modern records may also carry a Tanglish rendering.
 
-**Word record** (`words.jsonl`):
-```json
-{
-  "id": "mod_w_...",
-  "tamil_word": "தமிழ்",
-  "transliteration": "...",
-  "transliteration_status": "auto",
-  "transliteration_model": "indic-transliteration/ISO-15919",
-  "frequency": 0,
-  "grapheme_count": 0,
-  "language_mode": "modern",
-  "source_sentence_ids": ["..."],
-  "source_dataset": "...",
-  "source_url": "...",
-  "license": "...",
-  "review_status": "pending"
-}
-```
+**Word records** contain a stable ID, Tamil word, its Modern Tanglish aid where applicable, frequency, grapheme count, language mode, source sentence references, provenance metadata, and review status.
+
+Tanglish is an everyday pronunciation aid (for example, `eppadi irukka`), not ISO-15919 transliteration. Traditional Tamil remains a separate mode and does not require Tanglish.
 
 ## Setup
 
@@ -93,24 +70,16 @@ python -m pytest tests/ -q
 python scripts/check_file_limits.py --final --verify-no-audio
 ```
 
-Expected: all tests pass, both modes ≤ 20 MB, combined ≤ 40 MB, and no audio files present.
-
-## Reports
-
-- `reports/corpus_quality_report.md` — sentence/word quality findings and removals
-- `reports/word_uniqueness_report.md` — duplicate analysis and final counts
-- `reports/tamil_alphabet_coverage_report.md` — 246-letter coverage per mode, missing letters, ஆய்த எழுத்து (ஃ)
-- `reports/transliteration_review_report.md` — transliteration accuracy and manual-review queue
-- `reports/license_report.md` — source licences and provenance
+The final size check permits Modern to exceed 20 MB, checks Traditional against its 20 MB limit, and reports the combined size without enforcing a combined cap.
 
 ## Known limitations
 
-- Tamil alphabet coverage is not complete; missing 246-letter combinations are documented per mode. No words were invented to fill gaps.
-- Transliteration is generated with `indic-transliteration/ISO-15919` and is preserved as-is. Systematic mapping deviations are listed for a final manual/Tanglish review stage.
-- The frequency cap removed lower-frequency unique words to satisfy the hard 20 MB per-mode limit.
+- Tamil alphabet coverage and review status should be interpreted from the generated reports; no words should be invented solely to fill coverage gaps.
+- Tanglish quality requires linguistic review. Automated matching statistics are not proof that every rendering is natural or correct.
+- Source attribution and license metadata must be retained with corpus records.
 
 ## Contributing
 
 See [CONTRIBUTION.md](CONTRIBUTION.md).
 
-Keep everything local unless the change is intentionally pushed to this repository. Do not commit secrets, HF tokens, or audio data.
+Keep corpus changes traceable. Do not commit secrets, access tokens, or audio data.
