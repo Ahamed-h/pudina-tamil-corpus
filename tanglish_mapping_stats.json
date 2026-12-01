@@ -1,0 +1,18 @@
+{
+  "tanglish_words": 7779,
+  "sentences": 15467,
+  "sentence_status": {
+    "partial": 13274,
+    "full": 2193
+  },
+  "tokens_matched": 207441,
+  "tokens_unmatched": 48449,
+  "duplicate_sentence_ids": 0,
+  "duplicate_word_ids": 0,
+  "bad_source_refs": 0,
+  "frequency_mismatches": 0,
+  "problems": [],
+  "sentences_bytes": 16204086,
+  "words_bytes": 7221330,
+  "mode_bytes": 23426180
+}
