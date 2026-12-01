@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "corpus_version": "0.1.0",
+  "corpus_version": "0.2.0",
   "language_mode": "modern",
   "extraction_date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T04:23:14.593161+00:00",
+  "generated_at_utc": "2026-12-01T05:00:00+00:00",
   "sentence_count": 15467,
   "unique_word_count": 7779,
   "total_word_occurrences": 207441,
@@ -16,17 +16,22 @@
   "audio_downloaded": false,
   "encoding": "UTF-8",
   "normalization": "NFC",
+  "transliteration_type": "everyday_tanglish",
   "files": {
     "sentences.jsonl": {
-      "size_bytes": 12297401,
+      "size_bytes": 16204086,
       "records": 15467
     },
     "words.jsonl": {
-      "size_bytes": 7699821,
+      "size_bytes": 7221330,
       "records": 7779
     }
   },
-  "total_data_bytes_excluding_manifest": 19997222,
-  "total_size_bytes": 19997916,
-  "total_size_mb_decimal": 19.9979
+  "total_data_bytes_excluding_manifest": 23425416,
+  "total_size_bytes": 23426180,
+  "total_size_mb_decimal": 23.4262,
+  "size_policy": {
+    "hard_limit_mb": null,
+    "note": "Modern corpus is not truncated to satisfy a 20 MB limit; retain all complete sourced records."
+  }
 }
