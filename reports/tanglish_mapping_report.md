@@ -76,3 +76,24 @@ The Tanglish mapping is complete and internally consistent: every modern word
 has Tanglish, all sentence references and frequencies are valid, and all tests
 pass. The larger Modern corpus is now an accepted policy decision, documented in
 `README.md` and the Modern manifest.
+
+## Re-verification against `words.jsonl` as source of truth
+
+Rebuilt every modern sentence's `tanglish` field using `data/modern/words.jsonl`
+as the sole mapping source (7,779 word records). Result: **0 sentence records
+changed** — the existing mappings were already consistent with the word corpus.
+
+| Metric | Value |
+|---|---:|
+| Sentences checked | 15,467 |
+| Sentences changed | 0 |
+| Tokens mapped from word corpus | 207,441 |
+| Tokens without a word-corpus match (left as Tamil) | 48,449 |
+| Fully mapped sentences | 2,193 |
+| Partially mapped sentences | 13,274 |
+| Duplicate sentence IDs | 0 |
+| Bad source references | 0 |
+| Frequency mismatches | 0 |
+| Encoding problems | 0 |
+
+Evidence: `tanglish_sentence_mapping_stats.json`.

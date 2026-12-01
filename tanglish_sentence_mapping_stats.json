@@ -1,0 +1,17 @@
+{
+  "source_of_truth": "data/modern/words.jsonl",
+  "word_records": 7779,
+  "sentences": 15467,
+  "sentences_changed": 0,
+  "sentence_status": {
+    "partial": 13274,
+    "full": 2193
+  },
+  "tokens_mapped": 207441,
+  "tokens_unmapped": 48449,
+  "duplicate_sentence_ids": 0,
+  "bad_source_refs": 0,
+  "frequency_mismatches": 0,
+  "encoding_problems": [],
+  "sentence_bytes": 16204086
+}
